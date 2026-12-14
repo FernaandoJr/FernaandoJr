@@ -6,18 +6,6 @@
 - Fascinated by the full spectrum of creation, from UI/UX and web design to component architecture and how people actually use an interface.
 - I keep coming up with project ideas and make a point of shipping them. Exploring components, crafting interfaces, turning rough concepts into polished products.
 
-## Projects
-
-### [AstroVista](https://astrovista.fernaandojr.dev)
-
-Open source app that explores NASA's space images and videos, archiving daily APOD images dating back to 1995.
-
-### [mosaiq](https://mosaiq.fernaandojr.dev)
-
-Customizable QR code generator that runs 100% in the browser. Colors, modules, eyes, logo, PIX, and SVG / PNG / PDF download. No sign-up, no server.
-
-[See all projects →](https://fernaandojr.dev/projects)
-
 ## Stack
 
 <p>
